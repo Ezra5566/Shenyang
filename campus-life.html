@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Life — SYCU International Education</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Sans+Arabic:wght@300;400;500;700;900&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 28V16l8-6 8 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M17 28v-6h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="logo-text">SYCU International</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Home</a>
+                <a href="index.html#about" class="nav-link" data-i18n="nav_about">About</a>
+                <a href="programs.html" class="nav-link" data-i18n="nav_programs">Programs</a>
+                <a href="campus-life.html" class="nav-link active" data-i18n="nav_campus">Campus</a>
+                <a href="admission.html" class="nav-link" data-i18n="nav_admission">Admission</a>
+                <a href="admission.html" class="nav-link nav-cta" data-i18n="nav_apply">Apply Now</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                </button>
+                <div class="lang-switcher" id="langSwitcher">
+                    <button class="lang-btn" id="langToggle">
+                        <span class="lang-current">EN</span>
+                        <svg class="lang-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+                    </button>
+                    <div class="lang-dropdown" id="langDropdown">
+                        <button class="lang-option active" data-lang="en">English</button>
+                        <button class="lang-option" data-lang="zh">中文</button>
+                        <button class="lang-option" data-lang="fr">Français</button>
+                        <button class="lang-option" data-lang="ar">العربية</button>
+                    </div>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Campus Life Hero -->
+    <section class="adm-hero">
+        <div class="hero-bg">
+            <img src="images/web/naturalBeauty1.jpg" alt="SYCU Campus Life" class="hero-bg-img" loading="eager">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="container adm-hero-content">
+            <div class="hero-badge animate-in">
+                <span class="badge-dot"></span>
+                <span data-i18n="campus_tag">Campus Life</span>
+            </div>
+            <h1 class="adm-page-title animate-in" data-delay="100" data-i18n="campus_page_title">Campus Life</h1>
+            <p class="adm-page-subtitle animate-in" data-delay="200" data-i18n="campus_page_subtitle">Experience a vibrant campus environment designed for comfort, learning, and personal growth</p>
+        </div>
+    </section>
+
+    <!-- Smart Teaching System -->
+    <section class="section">
+        <div class="container">
+            <div class="campus-detail-card animate-in" data-delay="100">
+                <div class="campus-detail-img">
+                    <img src="images/web/smartteachingsystem.jpg" alt="Smart Teaching System at SYCU" loading="lazy">
+                </div>
+                <div class="campus-detail-content">
+                    <div class="campus-detail-icon">💻</div>
+                    <h3 data-i18n="campus_smart_title">Smart Teaching System</h3>
+                    <p data-i18n="campus_smart_detail_desc">Our classrooms are equipped with cutting-edge technology to enhance the learning experience. Each room features LED screens, surround sound systems, and flexible professional-grade furniture designed for interactive and collaborative learning.</p>
+                    <ul class="campus-detail-list">
+                        <li data-i18n="campus_smart_feat1">Interactive LED display screens in every classroom</li>
+                        <li data-i18n="campus_smart_feat2">Surround sound systems for multimedia presentations</li>
+                        <li data-i18n="campus_smart_feat3">Flexible professional-grade furniture for group work</li>
+                        <li data-i18n="campus_smart_feat4">High-speed Wi-Fi connectivity throughout campus</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialized Laboratories -->
+    <section class="section programs">
+        <div class="container">
+            <div class="campus-detail-card reverse animate-in" data-delay="100">
+                <div class="campus-detail-img">
+                    <img src="images/web/W020250805599763411401.jpg" alt="Specialized Laboratories at SYCU" loading="lazy">
+                </div>
+                <div class="campus-detail-content">
+                    <div class="campus-detail-icon">🔬</div>
+                    <h3 data-i18n="campus_labs_title">Specialized Laboratories</h3>
+                    <p data-i18n="campus_labs_detail_desc">State-of-the-art facilities designed for hands-on learning and research. Our laboratories provide students with access to the latest technology and equipment used in industry.</p>
+                    <ul class="campus-detail-list">
+                        <li data-i18n="campus_labs_feat1">Robotics and AI research laboratories</li>
+                        <li data-i18n="campus_labs_feat2">Additive manufacturing and 3D printing centers</li>
+                        <li data-i18n="campus_labs_feat3">Public opinion monitoring and data analysis rooms</li>
+                        <li data-i18n="campus_labs_feat4">Brand operation and marketing training studios</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comfortable Dormitories -->
+    <section class="section">
+        <div class="container">
+            <div class="campus-detail-card animate-in" data-delay="100">
+                <div class="campus-detail-img">
+                    <img src="images/web/dining&amenities.jpg" alt="Comfortable Dormitories at SYCU" loading="lazy">
+                </div>
+                <div class="campus-detail-content">
+                    <div class="campus-detail-icon">🏠</div>
+                    <h3 data-i18n="campus_dorm_title">Comfortable Dormitories</h3>
+                    <p data-i18n="campus_dorm_detail_desc">Our dormitories provide a comfortable and secure living environment for international students. Each room is designed with modern amenities to ensure a pleasant stay throughout your academic journey.</p>
+                    <ul class="campus-detail-list">
+                        <li data-i18n="campus_dorm_feat1">Double and quad room options with loft beds</li>
+                        <li data-i18n="campus_dorm_feat2">En-suite bathrooms with wet-dry separation</li>
+                        <li data-i18n="campus_dorm_feat3">24-hour hot water, air conditioning, and heating</li>
+                        <li data-i18n="campus_dorm_feat4">Dedicated Wi-Fi and study desks in each room</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports & Recreation -->
+    <section class="section programs">
+        <div class="container">
+            <div class="campus-detail-card reverse animate-in" data-delay="100">
+                <div class="campus-detail-img">
+                    <img src="images/web/sports&recreation.jpg" alt="Sports & Recreation at SYCU" loading="lazy">
+                </div>
+                <div class="campus-detail-content">
+                    <div class="campus-detail-icon">⚽</div>
+                    <h3 data-i18n="campus_sports_title">Sports & Recreation</h3>
+                    <p data-i18n="campus_sports_detail_desc">Stay active and healthy with our extensive sports and recreation facilities. From traditional sports to unique activities, there's something for everyone to enjoy.</p>
+                    <ul class="campus-detail-list">
+                        <li data-i18n="campus_sports_feat1">Professional tennis courts and golf course</li>
+                        <li data-i18n="campus_sports_feat2">Rowing, fencing, and swimming facilities</li>
+                        <li data-i18n="campus_sports_feat3">10+ professional art troupes for opera, music, and calligraphy</li>
+                        <li data-i18n="campus_sports_feat4">Modern gym and fitness center</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining & Amenities -->
+    <section class="section">
+        <div class="container">
+            <div class="campus-detail-card animate-in" data-delay="100">
+                <div class="campus-detail-img">
+                    <img src="images/web/W020220607381355757857.jpg" alt="Dining & Amenities at SYCU" loading="lazy">
+                </div>
+                <div class="campus-detail-content">
+                    <div class="campus-detail-icon">🍽️</div>
+                    <h3 data-i18n="campus_dining_title">Dining & Amenities</h3>
+                    <p data-i18n="campus_dining_detail_desc">Enjoy a variety of dining options and convenient amenities right on campus. Our facilities are designed to meet all your daily needs and provide a comfortable living experience.</p>
+                    <ul class="campus-detail-list">
+                        <li data-i18n="campus_dining_feat1">Diverse dining options including Hibiscus Cafe and Phoenix Restaurant</li>
+                        <li data-i18n="campus_dining_feat2">On-campus supermarkets and convenience stores</li>
+                        <li data-i18n="campus_dining_feat3">Medical centers and express delivery stations</li>
+                        <li data-i18n="campus_dining_feat4">Printing shops and banking services</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Natural Beauty -->
+    <section class="section programs">
+        <div class="container">
+            <div class="campus-detail-card reverse animate-in" data-delay="100">
+                <div class="campus-detail-img">
+                    <img src="images/web/naturalBeauty1.jpg" alt="Natural Beauty at SYCU" loading="lazy">
+                </div>
+                <div class="campus-detail-content">
+                    <div class="campus-detail-icon">🌿</div>
+                    <h3 data-i18n="campus_nature_title">Natural Beauty</h3>
+                    <p data-i18n="campus_nature_detail_desc">Located within the breathtaking Green Island Forest Park, our campus offers a unique blend of natural beauty and architectural elegance. The serene environment provides an inspiring backdrop for learning and personal growth.</p>
+                    <ul class="campus-detail-list">
+                        <li data-i18n="campus_nature_feat1">2,000-mu campus within Green Island Forest Park</li>
+                        <li data-i18n="campus_nature_feat2">65%+ green coverage with scenic lakes and mountains</li>
+                        <li data-i18n="campus_nature_feat3">Stunning European-style architecture throughout campus</li>
+                        <li data-i18n="campus_nature_feat4">Walking trails and outdoor study spaces</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus Activities Gallery -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-in" data-i18n="campus_gallery_tag">Campus Activities</span>
+                <h2 class="section-title animate-in" data-delay="100" data-i18n="campus_gallery_title">Life Beyond the Classroom</h2>
+                <p class="section-subtitle animate-in" data-delay="200" data-i18n="campus_gallery_subtitle">Discover the vibrant activities and experiences that make SYCU special</p>
+            </div>
+            <div class="campus-gallery">
+                <div class="gallery-item animate-in" data-delay="100">
+                    <img src="images/web/schooltrip.png" alt="School Trip" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-i18n="campus_gallery_trip">School Trips & Excursions</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-in" data-delay="200">
+                    <img src="images/web/students.png" alt="Student Life" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-i18n="campus_gallery_student">Student Activities</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-in" data-delay="300">
+                    <img src="images/web/allinternationalstudents.png" alt="International Students" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-i18n="campus_gallery_intl">International Community</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-in" data-delay="400">
+                    <img src="images/web/sports&recreation1.png" alt="Sports Activities" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-i18n="campus_gallery_sports">Sports & Athletics</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-in" data-delay="500">
+                    <img src="images/web/sunset.png" alt="Campus Sunset" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-i18n="campus_gallery_sunset">Campus at Sunset</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-in" data-delay="600">
+                    <img src="images/web/naturalBeauty.jpg" alt="Natural Scenery" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-i18n="campus_gallery_nature">Natural Scenery</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title animate-in" data-i18n="campus_cta_title">Experience Campus Life</h2>
+                <p class="section-subtitle animate-in" data-delay="100" data-i18n="campus_cta_subtitle">Apply now and become part of our vibrant international community</p>
+            </div>
+            <div class="admission-cta animate-in" data-delay="200">
+                <a href="admission.html" class="btn btn-primary btn-glow btn-lg">
+                    <span data-i18n="hero_apply">Start Your Journey</span>
+                    <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 28V16l8-6 8 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M17 28v-6h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>SYCU International</span>
+                    </div>
+                    <p data-i18n="footer_desc">Shenyang City University — School of International Education. Cultivating global talent since inception.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4 data-i18n="footer_quick">Quick Links</h4>
+                        <a href="index.html" data-i18n="nav_home">Home</a>
+                        <a href="index.html#about" data-i18n="nav_about">About</a>
+                        <a href="programs.html" data-i18n="nav_programs">Programs</a>
+                        <a href="campus-life.html" data-i18n="nav_campus">Campus</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-i18n="footer_admission">Admission</h4>
+                        <a href="admission.html" data-i18n="nav_apply">Apply Now</a>
+                        <a href="index.html#admission" data-i18n="footer_process">Admission Process</a>
+                        <a href="index.html#tuition" data-i18n="nav_programs">Tuition & Fees</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Shenyang City University. <span data-i18n="footer_rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

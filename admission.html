@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply — SYCU International Education</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Sans+Arabic:wght@300;400;500;700;900&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 28V16l8-6 8 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M17 28v-6h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="logo-text">SYCU International</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Home</a>
+                <a href="index.html#about" class="nav-link" data-i18n="nav_about">About</a>
+                <a href="index.html#programs" class="nav-link" data-i18n="nav_programs">Programs</a>
+                <a href="index.html#campus" class="nav-link" data-i18n="nav_campus">Campus</a>
+                <a href="admission.html" class="nav-link active" data-i18n="nav_admission">Admission</a>
+                <a href="admission.html" class="nav-link nav-cta" data-i18n="nav_apply">Apply Now</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                </button>
+                <div class="lang-switcher" id="langSwitcher">
+                    <button class="lang-btn" id="langToggle">
+                        <span class="lang-current">EN</span>
+                        <svg class="lang-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+                    </button>
+                    <div class="lang-dropdown" id="langDropdown">
+                        <button class="lang-option active" data-lang="en">English</button>
+                        <button class="lang-option" data-lang="zh">中文</button>
+                        <button class="lang-option" data-lang="fr">Français</button>
+                        <button class="lang-option" data-lang="ar">العربية</button>
+                    </div>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Admission Hero -->
+    <section class="adm-hero">
+        <div class="hero-bg">
+            <img src="images/web/W020220520432488127370.jpg" alt="SYCU Campus at Dusk" class="hero-bg-img" loading="eager">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="container adm-hero-content">
+            <div class="hero-badge animate-in">
+                <span class="badge-dot"></span>
+                <span data-i18n="admission_tag">How to Apply</span>
+            </div>
+            <h1 class="adm-page-title animate-in" data-delay="100" data-i18n="adm_page_title">Apply to SYCU International</h1>
+            <p class="adm-page-subtitle animate-in" data-delay="200" data-i18n="adm_page_subtitle">Take the first step toward your academic journey in China</p>
+        </div>
+    </section>
+
+    <!-- Form + Requirements Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="adm-grid">
+                <!-- Application Form -->
+                <div class="adm-form-card animate-in">
+                    <h3 data-i18n="adm_form_title">Application Form</h3>
+                    <form id="admForm">
+                        <div class="form-group">
+                            <label data-i18n="adm_form_name">Full Name</label>
+                            <input type="text" name="name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-i18n="adm_form_email">Email Address</label>
+                                <input type="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label data-i18n="adm_form_phone">Phone Number</label>
+                                <input type="tel" name="phone">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-i18n="adm_form_nationality">Nationality</label>
+                                <input type="text" name="nationality" required>
+                            </div>
+                            <div class="form-group">
+                                <label data-i18n="adm_form_dob">Date of Birth</label>
+                                <input type="date" name="dob" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-i18n="adm_form_gender">Gender</label>
+                                <select name="gender" required>
+                                    <option value="" disabled selected data-i18n="adm_form_program_select">Select...</option>
+                                    <option value="male" data-i18n="adm_form_gender_male">Male</option>
+                                    <option value="female" data-i18n="adm_form_gender_female">Female</option>
+                                    <option value="other" data-i18n="adm_form_gender_other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label data-i18n="adm_form_level">Study Level</label>
+                                <select name="level" required>
+                                    <option value="" disabled selected data-i18n="adm_form_program_select">Select...</option>
+                                    <option value="undergrad" data-i18n="adm_form_level_undergrad">Undergraduate</option>
+                                    <option value="language" data-i18n="adm_form_level_language">Language Program</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="adm_form_program">Desired Program</label>
+                            <select name="program" required>
+                                <option value="" disabled selected data-i18n="adm_form_program_select">Select a program</option>
+                                <option value="business">Business Administration</option>
+                                <option value="ai">Artificial Intelligence</option>
+                                <option value="civil">Civil Engineering</option>
+                                <option value="cs">Computer Science & Technology</option>
+                                <option value="chinese">Chinese Language</option>
+                                <option value="lang-beginner">Chinese Language (Beginner)</option>
+                                <option value="lang-intermediate">Chinese Language (Intermediate)</option>
+                                <option value="lang-advanced">Chinese Language (Advanced)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="adm_form_education">Highest Education Level</label>
+                            <select name="education" required>
+                                <option value="" disabled selected data-i18n="adm_form_program_select">Select...</option>
+                                <option value="highschool" data-i18n="adm_form_education_highschool">High School</option>
+                                <option value="bachelors" data-i18n="adm_form_education_bachelors">Bachelor's Degree</option>
+                                <option value="masters" data-i18n="adm_form_education_masters">Master's Degree</option>
+                            </select>
+                        </div>
+
+                        <!-- Document Checkboxes -->
+                        <div class="form-checkboxes">
+                            <h4 data-i18n="adm_form_docs">Required Documents</h4>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="doc1" required>
+                                <span data-i18n="adm_form_doc1">Valid passport copy</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="doc2" required>
+                                <span data-i18n="adm_form_doc2">High school diploma / degree certificate</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="doc3" required>
+                                <span data-i18n="adm_form_doc3">Academic transcripts</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="doc4">
+                                <span data-i18n="adm_form_doc4">Language proficiency certificate (if applicable)</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="doc5">
+                                <span data-i18n="adm_form_doc5">Personal statement / study plan</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="doc6">
+                                <span data-i18n="adm_form_doc6">Two recommendation letters</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full btn-submit" data-i18n="adm_form_submit">Submit Application</button>
+                    </form>
+
+                    <div class="form-success" id="formSuccess">
+                        <div class="form-success-icon">✓</div>
+                        <h4 data-i18n="adm_form_success">Application submitted successfully! We will contact you soon.</h4>
+                        <p>You will receive a confirmation email shortly.</p>
+                    </div>
+                </div>
+
+                <!-- Requirements -->
+                <div>
+                    <div class="req-card animate-in" data-delay="100">
+                        <h3 data-i18n="adm_section_title">Admission Requirements</h3>
+                        <div class="req-item">
+                            <div class="req-icon">📄</div>
+                            <div class="req-text">
+                                <h4 data-i18n="req_passport">Valid Passport</h4>
+                                <p data-i18n="req_passport_desc">A copy of your valid passport with at least 12 months remaining before expiration.</p>
+                            </div>
+                        </div>
+                        <div class="req-item">
+                            <div class="req-icon">🎓</div>
+                            <div class="req-text">
+                                <h4 data-i18n="req_diploma">Academic Diploma</h4>
+                                <p data-i18n="req_diploma_desc">High school diploma for undergraduate programs or bachelor's degree for graduate pathway.</p>
+                            </div>
+                        </div>
+                        <div class="req-item">
+                            <div class="req-icon">📊</div>
+                            <div class="req-text">
+                                <h4 data-i18n="req_transcripts">Academic Transcripts</h4>
+                                <p data-i18n="req_transcripts_desc">Official transcripts from your previous educational institutions with grades and coursework.</p>
+                            </div>
+                        </div>
+                        <div class="req-item">
+                            <div class="req-icon">🗣️</div>
+                            <div class="req-text">
+                                <h4 data-i18n="req_language">Language Proficiency</h4>
+                                <p data-i18n="req_language_desc">HSK certificate or equivalent for Chinese-taught programs. No specific requirement for language programs.</p>
+                            </div>
+                        </div>
+                        <div class="req-item">
+                            <div class="req-icon">🏥</div>
+                            <div class="req-text">
+                                <h4 data-i18n="req_health">Health Certificate</h4>
+                                <p data-i18n="req_health_desc">Physical examination record within 6 months prior to enrollment date.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Timeline -->
+    <section class="section adm-timeline-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-in" data-i18n="admission_tag">How to Apply</span>
+                <h2 class="section-title animate-in" data-delay="100" data-i18n="adm_timeline_title">Application Timeline</h2>
+            </div>
+            <div class="timeline-grid">
+                <div class="timeline-card animate-in" data-delay="100">
+                    <h4 data-i18n="timeline_fall">Fall Semester (September)</h4>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span data-i18n="timeline_fall_early">March - May: Application period</span>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span data-i18n="timeline_fall_review">June - July: Review & admission</span>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span data-i18n="timeline_fall_arrive">August - September: Arrival & registration</span>
+                    </div>
+                </div>
+                <div class="timeline-card animate-in" data-delay="200">
+                    <h4 data-i18n="timeline_spring">Spring Semester (March)</h4>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span data-i18n="timeline_spring_early">September - November: Application period</span>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span data-i18n="timeline_spring_review">December - January: Review & admission</span>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span data-i18n="timeline_spring_arrive">February - March: Arrival & registration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-in" data-i18n="adm_faq_tag">FAQ</span>
+                <h2 class="section-title animate-in" data-delay="100" data-i18n="adm_faq_title">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item animate-in" data-delay="100">
+                    <button class="faq-question">
+                        <span data-i18n="faq_q1">Can I work while studying?</span>
+                        <svg class="faq-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-i18n="faq_a1">International students in China can work part-time with proper authorization from their university and local public security bureau.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-in" data-delay="150">
+                    <button class="faq-question">
+                        <span data-i18n="faq_q2">Is there accommodation on campus?</span>
+                        <svg class="faq-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-i18n="faq_a2">Yes! We offer comfortable double and quad dormitories with en-suite bathrooms, air conditioning, Wi-Fi, and 24-hour hot water.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-in" data-delay="200">
+                    <button class="faq-question">
+                        <span data-i18n="faq_q3">What scholarships are available?</span>
+                        <svg class="faq-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-i18n="faq_a3">All international students receive automatic scholarships: ¥10,000/year for undergraduate programs and ¥6,000/year for language programs.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-in" data-delay="250">
+                    <button class="faq-question">
+                        <span data-i18n="faq_q4">How long does the visa process take?</span>
+                        <svg class="faq-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-i18n="faq_a4">After receiving your official admission letter and JW202 form, the visa process typically takes 1-4 weeks depending on your country.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Footer -->
+    <section class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-in" data-i18n="contact_tag">Get in Touch</span>
+                <h2 class="section-title animate-in" data-delay="100" data-i18n="contact_title">Contact Us</h2>
+                <p class="section-subtitle animate-in" data-delay="200" data-i18n="contact_subtitle">We're here to help you every step of the way</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card animate-in" data-delay="100">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><path d="M12 8h24a4 4 0 014 4v24a4 4 0 01-4 4H12a4 4 0 01-4-4V12a4 4 0 014-4z" stroke="currentColor" stroke-width="2.5"/><path d="M16 16h16M16 24h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3 data-i18n="contact_phone_title">Phone</h3>
+                    <p class="contact-detail">+86 (024) 89597619</p>
+                </div>
+                <div class="contact-card animate-in" data-delay="200">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2.5"/><path d="M8 24c0 0 6-12 16-12s16 12 16 12-6 12-16 12S8 24 8 24z" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2.5"/></svg>
+                    </div>
+                    <h3 data-i18n="contact_website_title">Website</h3>
+                    <p class="contact-detail">www.shenyangcu.edu.cn</p>
+                </div>
+                <div class="contact-card animate-in" data-delay="300">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><path d="M24 4C16 4 8 12 8 24c0 8 16 20 16 20s16-12 16-20C40 12 32 4 24 4z" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="22" r="6" stroke="currentColor" stroke-width="2.5"/></svg>
+                    </div>
+                    <h3 data-i18n="contact_address_title">Address</h3>
+                    <p class="contact-detail" data-i18n="contact_address">No. 2 Wutong Street, Sujiatun District, Shenyang City, China</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 28V16l8-6 8 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M17 28v-6h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>SYCU International</span>
+                    </div>
+                    <p data-i18n="footer_desc">Shenyang City University — School of International Education. Cultivating global talent since inception.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4 data-i18n="footer_quick">Quick Links</h4>
+                        <a href="index.html" data-i18n="nav_home">Home</a>
+                        <a href="index.html#about" data-i18n="nav_about">About</a>
+                        <a href="index.html#programs" data-i18n="nav_programs">Programs</a>
+                        <a href="index.html#campus" data-i18n="nav_campus">Campus</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-i18n="footer_admission">Admission</h4>
+                        <a href="admission.html" data-i18n="nav_apply">Apply Now</a>
+                        <a href="#admission" data-i18n="footer_process">Admission Process</a>
+                        <a href="index.html#tuition" data-i18n="nav_programs">Tuition & Fees</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Shenyang City University. <span data-i18n="footer_rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

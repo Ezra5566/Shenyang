@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shenyang City University - School of International Education</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Sans+Arabic:wght@300;400;500;700;900&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">SYCU</div>
+            <div class="preloader-bar"><div class="preloader-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 28V16l8-6 8 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M17 28v-6h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="logo-text">SYCU International</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active" data-i18n="nav_home">Home</a>
+                <a href="#about" class="nav-link" data-i18n="nav_about">About</a>
+                <a href="programs.html" class="nav-link" data-i18n="nav_programs">Programs</a>
+                <a href="campus-life.html" class="nav-link" data-i18n="nav_campus">Campus</a>
+                <a href="#admission" class="nav-link" data-i18n="nav_admission">Admission</a>
+                <a href="admission.html" class="nav-link nav-cta" data-i18n="nav_apply">Apply Now</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                </button>
+                <div class="lang-switcher" id="langSwitcher">
+                    <button class="lang-btn" id="langToggle">
+                        <span class="lang-current">EN</span>
+                        <svg class="lang-arrow" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+                    </button>
+                    <div class="lang-dropdown" id="langDropdown">
+                        <button class="lang-option active" data-lang="en">English</button>
+                        <button class="lang-option" data-lang="zh">中文</button>
+                        <button class="lang-option" data-lang="fr">Français</button>
+                        <button class="lang-option" data-lang="ar">العربية</button>
+                    </div>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/web/W020220520434482807838.jpg" alt="Shenyang City University Campus" class="hero-bg-img" loading="eager">
+            <div class="hero-gradient"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-in" data-delay="0">
+                <span class="badge-dot"></span>
+                <span data-i18n="hero_badge">Belt & Road University Alliance Member</span>
+            </div>
+            <h1 class="hero-title animate-in" data-delay="100">
+                <span class="title-line" data-i18n="hero_title_1">Welcome to</span>
+                <span class="title-line title-accent" data-i18n="hero_title_2">Shenyang City University</span>
+                <span class="title-line title-sub" data-i18n="hero_title_3">School of International Education</span>
+            </h1>
+            <p class="hero-description animate-in" data-delay="200" data-i18n="hero_desc">
+                Cultivating globally-minded, high-quality, application-oriented talent in one of China's most beautiful campuses — nestled within Green Island Forest Park.
+            </p>
+            <div class="hero-actions animate-in" data-delay="300">
+                <a href="admission.html" class="btn btn-primary btn-glow">
+                    <span data-i18n="hero_apply">Start Your Journey</span>
+                    <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"/></svg>
+                </a>
+                <a href="#programs" class="btn btn-outline">
+                    <span data-i18n="hero_explore">Explore Programs</span>
+                </a>
+            </div>
+            <div class="hero-stats animate-in" data-delay="400">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="100">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label" data-i18n="stat_partners">Partner Universities</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="2000">0</span><span class="stat-suffix"> mu</span>
+                    <span class="stat-label" data-i18n="stat_campus">Campus Area</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="65">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label" data-i18n="stat_green">Green Coverage</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <span data-i18n="hero_scroll">Scroll to explore</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-in" data-i18n="about_tag">About Us</span>
+                <h2 class="section-title animate-in" data-delay="100" data-i18n="about_title">A Gateway to Global Education</h2>
+                <p class="section-subtitle animate-in" data-delay="200" data-i18n="about_subtitle">Empowering international students with world-class education in the heart of Shenyang</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card feature-card animate-in" data-delay="100">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/><path d="M24 8l4 8h8l-6 5 2 9-8-5-8 5 2-9-6-5h8l4-8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3 data-i18n="about_mission_title">Our Mission</h3>
+                    <p data-i18n="about_mission_desc">Shenyang City University focuses on cultivating globally-minded, high-quality, application-oriented talent with a comprehensive international education ecosystem.</p>
+                </div>
+                <div class="about-card feature-card animate-in" data-delay="200">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/><path d="M14 34V20l10-8 10 8v14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34v-8h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3 data-i18n="about_alliance_title">Global Alliance</h3>
+                    <p data-i18n="about_alliance_desc">Proud member of the Belt and Road University Alliance with partnerships spanning over 100 universities across the globe, fostering cross-cultural academic exchange.</p>
+                </div>
+                <div class="about-card feature-card animate-in" data-delay="300">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/><path d="M24 14v20M14 24h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3 data-i18n="about_hub_title">One-Stop Hub</h3>
+                    <p data-i18n="about_hub_desc">The School of International Education serves as the central hub for international cooperation, study guidance, and cross-cultural exchanges — offering comprehensive one-stop services.</p>
+                </div>
+            </div>
+            <div class="about-showcase animate-in" data-delay="200">
+                <div class="showcase-visual">
+                    <img src="images/web/W020250509316478825720.png" alt="Students collaborating at SYCU" class="campus-showcase-img" loading="lazy">
+                    <div class="image-overlay">
+                        <span class="overlay-text" data-i18n="about_showcase_label">Green Island Forest Park Campus</span>
+                    </div>
+                </div>
+                <div class="showcase-content">
+                    <h3 data-i18n="about_campus_title">A Campus Like No Other</h3>
+                    <p data-i18n="about_campus_desc">Situated within the breathtaking Green Island Forest Park, our 2,000-mu campus features stunning European-style architecture, serene lakes, rolling mountains, and a green coverage rate exceeding 65% — creating an inspiring environment for learning and growth.</p>
+                    <div class="showcase-features">
+                        <div class="showcase-feature">
+                            <div class="feature-check">✓</div>
+                            <span data-i18n="about_feature_1">European-Style Architecture</span>
+                        </div>
+                        <div class="showcase-feature">
+                            <div class="feature-check">✓</div>
+                            <span data-i18n="about_feature_2">Lakes & Mountain Scenery</span>
+                        </div>
+                        <div class="showcase-feature">
+                            <div class="feature-check">✓</div>
+                            <span data-i18n="about_feature_3">Smart Teaching System</span>
+                        </div>
+                        <div class="showcase-feature">
+                            <div class="feature-check">✓</div>
+                            <span data-i18n="about_feature_4">State-of-the-Art Laboratories</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Panoramic Campus Banner -->
+    <section class="panoramic-banner">
+        <div class="panoramic-img-wrap">
+            <img src="images/web/W020220419371427753380.jpg" alt="Shenyang City University Campus Panorama" class="panoramic-img" loading="lazy">
+            <div class="panoramic-overlay"></div>
+        </div>
+        <div class="panoramic-content animate-in">
+            <h2 data-i18n="panoramic_title">Discover a World-Class Campus</h2>
+            <p data-i18n="panoramic_desc">Nestled within Green Island Forest Park — where architecture meets nature</p>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="section programs" id="programs">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-in" data-i18n="programs_tag">Academic Programs</span>
+                <h2 class="section-title animate-in" data-delay="100" data-i18n="programs_title">Shape Your Future</h2>
+                <p class="section-subtitle animate-in" data-delay="200" data-i18n="programs_subtitle">Choose from our carefully designed programs taught by expert faculty</p>
+            </div>
+            <div class="programs-tabs">
+                <button class="tab-btn active" data-tab="undergrad" data-i18n="tab_undergrad">Undergraduate Programs</button>
+                <button class="tab-btn" data-tab="language" data-i18n="tab_language">Language Programs</button>
+            </div>
+            <div class="programs-grid" id="programsGrid">
+                <!-- Undergraduate Programs -->
+                <div class="program-card animate-in" data-delay="100" data-category="undergrad">
+                    <div class="program-icon" style="--accent: #6366f1;">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="8" stroke="currentColor" stroke-width="2"/><path d="M16 32V22h6v10M26 32V18h6v14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3 data-i18n="prog_ba_title">Business Administration</h3>
+                    <p data-i18n="prog_ba_desc">Develop global business acumen with a curriculum designed for the international marketplace. Learn strategic management, marketing, finance, and entrepreneurship.</p>
+                    <div class="program-meta">
+                        <span class="meta-badge">4 Years</span>
+                        <span class="meta-badge" data-i18n="prog_ba_degree">Bachelor's Degree</span>
+                    </div>
+                </div>
+                <div class="program-card animate-in" data-delay="200" data-category="undergrad">
+                    <div class="program-icon" style="--accent: #8b5cf6;">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="8" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="22" r="6" stroke="currentColor" stroke-width="2"/><path d="M16 36c0-4.418 3.582-8 8-8s8 3.582 8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3 data-i18n="prog_ai_title">Artificial Intelligence</h3>
+                    <p data-i18n="prog_ai_desc">Master the cutting-edge field of AI technology. Study machine learning, deep learning, computer vision, and natural language processing with hands-on projects.</p>
+                    <div class="program-meta">
+                        <span class="meta-badge">4 Years</span>
+                        <span class="meta-badge" data-i18n="prog_ai_degree">Bachelor's Degree</span>
+                    </div>
+                </div>
+                <div class="program-card animate-in" data-delay="300" data-category="undergrad">
+                    <div class="program-icon" style="--accent: #ec4899;">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="8" stroke="currentColor" stroke-width="2"/><path d="M14 34V20l10-8 10 8v14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="20" y="26" width="8" height="8" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3 data-i18n="prog_ce_title">Civil Engineering</h3>
+                    <p data-i18n="prog_ce_desc">Build the infrastructure of tomorrow. Gain expertise in structural engineering, construction management, and sustainable building technologies.</p>
+                    <div class="program-meta">
+                        <span class="meta-badge">4 Years</span>
+                        <span class="meta-badge" data-i18n="prog_ce_degree">Bachelor's Degree</span>
+                    </div>
+                </div>
+                <div class="program-card animate-in" data-delay="400" data-category="undergrad">
+                    <div class="program-icon" style="--accent: #06b6d4;">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="8" stroke="currentColor" stroke-width="2"/><path d="M18 18h12v12H18z" stroke="currentColor" stroke-width="2"/><path d="M22 14v4M26 14v4M22 30v4M26 30v4M14 22h4M30 22h4M14 26h4M30 26h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3 data-i18n="prog_cs_title">Computer Science & Technology</h3>
+                    <p data-i18n="prog_cs_desc">Dive into the world of software development, algorithms, and systems design. Prepare for a career in the rapidly evolving tech industry.</p>
+                    <div class="program-meta">
+                        <span class="meta-badge">4 Years</span>
+                        <span class="meta-badge" data-i18n="prog_cs_degree">Bachelor's Degree</span>
+                    </div>
+                </div>
+                <div class="program-card animate-in" data-delay="500" data-category="undergrad">
+                    <div class="program-icon" style="--accent: #f59e0b;">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="8" stroke="currentColor" stroke-width="2"/><path d="M16 32l4-8 4 4 4-12 4 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3 data-i18n="prog_cl_title">Chinese Language</h3>
+                    <p data-i18n="prog_cl_desc">Immerse yourself in Chinese language and culture. Master Mandarin through intensive courses combining classroom learning with cultural experiences.</p>
+                    <div class="program-meta">
+                        <span class="meta-badge">4 Years</span>
+                        <span class="meta-badge" data-i18n="prog_cl_degree">Bachelor's Degree</span>
+                    </div>
+                </div>
+
+                <!-- Language Programs -->
+                <div class="program-card animate-in" data-delay="100" data-category="language" style="display:none;">
+                    <div class="program-icon" style="--accent: #10b981;">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="8" stroke="currentColor" stroke-width="2"/><path d="M16 16h16M16 24h12M16 32h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3 data-i18n="prog_beginner_title">Beginner Chinese</h3>
+                    <p data-i18n="prog_beginner_desc">Start from scratch with our systematic beginner courses. Build a strong foundation in Chinese language with immersive cultural experiences and a Sino-foreign co-teaching model.</p>
+                    <div class="program-meta">
+                        <span class="meta-badge">1 Semester+</span>
+                        <span class="meta-badge" data-i18n="prog_beginner_level">Beginner Level</span>
+                    </div>
+                </div>
+                <div class="program-card animate-in" data-delay="200" data-category="language" style="display:none;">
+                    <div class="program-icon" style="--accent: #14b8a6;">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="8" stroke="currentColor" stroke-width="2"/><path d="M16 16h16M16 24h16M16 32h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3 data-i18n="prog_intermediate_title">Intermediate Chinese</h3>
+                    <p data-i18n="prog_intermediate_desc">Advance your skills with intermediate-level courses. Enhance your fluency, expand vocabulary, and deepen understanding of Chinese culture through interactive sessions.</p>
+                    <div class="program-meta">
+                        <span class="meta-badge">1 Semester+</span>
+                        <span class="meta-badge" data-i18n="prog_intermediate_level">Intermediate Level</span>
+                    </div>
+                </div>
+                <div class="program-card animate-in" data-delay="300" data-category="language" style="display:none;">
+                    <div class="program-icon" style="--accent: #0ea5e9;">
+                        <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="8" stroke="currentColor" stroke-width="2"/><path d="M16 16h16M16 24h16M16 32h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="36" cy="16" r="3" fill="currentColor"/></svg>
+                    </div>
+                    <h3 data-i18n="prog_advanced_title">Advanced Chinese & Master Pathway</h3>
+                    <p data-i18n="prog_advanced_desc">Reach mastery level and prepare for postgraduate studies in China. Our bachelor-to-master pathway program provides seamless transition to graduate programs.</p>
+                    <div class="program-meta">
+                        <span class="meta-badge">1-2 Years</span>
+                        <span class="meta-badge" data-i18n="prog_advanced_level">Advanced / Master Pathway</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tuition Section -->
+    <section class="section tuition" id="tuition">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-in" data-i18n="tuition_tag">Affordable Excellence</span>
+                <h2 class="section-title animate-in" data-delay="100" data-i18n="tuition_title">Tuition & Scholarships</h2>
+                <p class="section-subtitle animate-in" data-delay="200" data-i18n="tuition_subtitle">World-class education with generous scholarship support</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card animate-in" data-delay="100">
+                    <div class="pricing-header">
+                        <h3 data-i18n="price_undergrad_title">Undergraduate Programs</h3>
+                        <p class="pricing-desc" data-i18n="price_undergrad_desc">Bachelor's degree programs in Business, AI, Engineering, CS, and Chinese Language</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="price-label" data-i18n="price_after">After Scholarship</span>
+                        <div class="price-value">
+                            <span class="price-currency">¥</span>
+                            <span class="price-number">12,000</span>
+                            <span class="price-period" data-i18n="price_year">/year</span>
+                        </div>
+                        <div class="price-original">
+                            <span data-i18n="price_original">Standard: ¥22,000/year</span>
+                        </div>
+                        <div class="scholarship-badge">
+                            <span data-i18n="price_scholarship">¥10,000 Scholarship Included</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> <span data-i18n="price_feat_1">Full bachelor's degree program</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price_feat_2">JW202 visa assistance</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price_feat_3">Campus facilities access</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price_feat_4">Bachelor-to-master pathway</span></li>
+                    </ul>
+                    <a href="admission.html" class="btn btn-primary btn-full" data-i18n="price_apply">Apply Now</a>
+                </div>
+                <div class="pricing-card featured animate-in" data-delay="200">
+                    <div class="featured-badge" data-i18n="price_popular">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 data-i18n="price_lang_title">Language Programs</h3>
+                        <p class="pricing-desc" data-i18n="price_lang_desc">Systematic Chinese courses from beginner to advanced with immersive experiences</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="price-label" data-i18n="price_after">After Scholarship</span>
+                        <div class="price-value">
+                            <span class="price-currency">¥</span>
+                            <span class="price-number">10,000</span>
+                            <span class="price-period" data-i18n="price_year">/year</span>
+                        </div>
+                        <div class="price-original">
+                            <span data-i18n="price_original_lang">Standard: ¥16,000/year</span>
+                        </div>
+                        <div class="scholarship-badge">
+                            <span data-i18n="price_scholarship_lang">¥6,000 Scholarship Included</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> <span data-i18n="price_feat_lang_1">Beginner to master level courses</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price_feat_lang_2">Sino-foreign co-teaching model</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price_feat_lang_3">Cultural immersion activities</span></li>
+                        <li><span class="check">✓</span> <span data-i18n="price_feat_lang_4">Visa assistance included</span></li>
+                    </ul>
+                    <a href="admission.html" class="btn btn-primary btn-full" data-i18n="price_apply">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus Life Section -->
+    <section class="section campus" id="campus">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-in" data-i18n="campus_tag">Campus Life</span>
+                <h2 class="section-title animate-in" data-delay="100" data-i18n="campus_title">Experience Campus Excellence</h2>
+                <p class="section-subtitle animate-in" data-delay="200" data-i18n="campus_subtitle">Modern facilities designed for comfort, learning, and personal growth</p>
+            </div>
+            <div class="campus-showcase">
+                <div class="campus-item campus-card-with-img animate-in" data-delay="100">
+                    <div class="campus-card-img">
+                        <img src="images/web/W020220520433041754282.jpg" alt="Green Island Lecture Hall" loading="lazy">
+                    </div>
+                    <h3 data-i18n="campus_smart_title">Smart Teaching System</h3>
+                    <p data-i18n="campus_smart_desc">Classrooms equipped with LED screens, surround sound systems, and flexible professional-grade furniture for interactive learning experiences.</p>
+                </div>
+                <div class="campus-item campus-card-with-img animate-in" data-delay="200">
+                    <div class="campus-card-img">
+                        <img src="images/web/W020250805599763411401.jpg" alt="Specialized Laboratories" loading="lazy">
+                    </div>
+                    <h3 data-i18n="campus_labs_title">Specialized Laboratories</h3>
+                    <p data-i18n="campus_labs_desc">State-of-the-art facilities including robotics labs, additive manufacturing centers, public opinion monitoring rooms, and brand operation training studios.</p>
+                </div>
+                <div class="campus-item campus-card-with-img animate-in" data-delay="300">
+                    <div class="campus-card-img">
+                        <img src="images/web/W020220520432488127370.jpg" alt="Comfortable Dormitories" loading="lazy">
+                    </div>
+                    <h3 data-i18n="campus_dorm_title">Comfortable Dormitories</h3>
+                    <p data-i18n="campus_dorm_desc">Double and quad rooms with loft beds, desks, en-suite bathrooms (wet-dry separation), 24-hour hot water, air conditioning, and dedicated Wi-Fi.</p>
+                </div>
+                <div class="campus-item campus-card-with-img animate-in" data-delay="400">
+                    <div class="campus-card-img">
+                        <img src="images/web/W020220607381355757857.jpg" alt="Sports & Recreation" loading="lazy">
+                    </div>
+                    <h3 data-i18n="campus_sports_title">Sports & Recreation</h3>
+                    <p data-i18n="campus_sports_desc">Extensive facilities including tennis courts, golf course, rowing, fencing, and 10+ professional art troupes for opera, music, and calligraphy.</p>
+                </div>
+                <div class="campus-item campus-card-with-img animate-in" data-delay="500">
+                    <div class="campus-card-img">
+                        <img src="images/web/W020220419371427753380.jpg" alt="Dining & Amenities" loading="lazy">
+                    </div>
+                    <h3 data-i18n="campus_dining_title">Dining & Amenities</h3>
+                    <p data-i18n="campus_dining_desc">On-campus supermarkets, printing shops, medical centers, express delivery stations, and diverse dining options including Hibiscus Cafe and Phoenix Restaurant.</p>
+                </div>
+                <div class="campus-item campus-card-with-img animate-in" data-delay="600">
+                    <div class="campus-card-img">
+                        <img src="images/web/W020220520432340768547.jpg" alt="Natural Beauty" loading="lazy">
+                    </div>
+                    <h3 data-i18n="campus_nature_title">Natural Beauty</h3>
+                    <p data-i18n="campus_nature_desc">Located within Green Island Forest Park with 65%+ green coverage, featuring scenic lakes, mountains, and stunning European-style architecture throughout campus.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Process Section -->
+    <section class="section admission" id="admission">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-in" data-i18n="admission_tag">How to Apply</span>
+                <h2 class="section-title animate-in" data-delay="100" data-i18n="admission_title">Your Path to Admission</h2>
+                <p class="section-subtitle animate-in" data-delay="200" data-i18n="admission_subtitle">A simple 5-step process to begin your academic journey</p>
+            </div>
+            <div class="process-timeline">
+                <div class="timeline-line"></div>
+                <div class="process-step animate-in" data-delay="100">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3 data-i18n="step1_title">Submit Materials</h3>
+                        <p data-i18n="step1_desc">Send your proof of identity, academic records, and other required documents to the admissions office for preliminary review.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-in" data-delay="200">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3 data-i18n="step2_title">Pre-Admission Notice</h3>
+                        <p data-i18n="step2_desc">Receive your preliminary admission notice once your documents have been reviewed and approved by the admissions committee.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-in" data-delay="300">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3 data-i18n="step3_title">Tuition Deposit</h3>
+                        <p data-i18n="step3_desc">Pay your tuition deposit to confirm your spot. Upon payment, you will receive your official admission letter.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-in" data-delay="400">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3 data-i18n="step4_title">Visa Application</h3>
+                        <p data-i18n="step4_desc">The school assists with the JW202 form required for X1/X2 visa applications to study in China.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-in" data-delay="500">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3 data-i18n="step5_title">Campus Enrollment</h3>
+                        <p data-i18n="step5_desc">Arrive on campus for official registration. Welcome to your new home at Shenyang City University!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="admission-cta animate-in" data-delay="300">
+                <a href="admission.html" class="btn btn-primary btn-glow btn-lg">
+                    <span data-i18n="admission_cta">Begin Your Application</span>
+                    <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-in" data-i18n="contact_tag">Get in Touch</span>
+                <h2 class="section-title animate-in" data-delay="100" data-i18n="contact_title">Contact Us</h2>
+                <p class="section-subtitle animate-in" data-delay="200" data-i18n="contact_subtitle">We're here to help you every step of the way</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card animate-in" data-delay="100">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><path d="M12 8h24a4 4 0 014 4v24a4 4 0 01-4 4H12a4 4 0 01-4-4V12a4 4 0 014-4z" stroke="currentColor" stroke-width="2.5"/><path d="M16 16h16M16 24h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3 data-i18n="contact_phone_title">Phone</h3>
+                    <p class="contact-detail">+86 (024) 89597619</p>
+                </div>
+                <div class="contact-card animate-in" data-delay="200">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2.5"/><path d="M8 24c0 0 6-12 16-12s16 12 16 12-6 12-16 12S8 24 8 24z" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2.5"/></svg>
+                    </div>
+                    <h3 data-i18n="contact_website_title">Website</h3>
+                    <p class="contact-detail">www.shenyangcu.edu.cn</p>
+                </div>
+                <div class="contact-card animate-in" data-delay="300">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><path d="M24 4C16 4 8 12 8 24c0 8 16 20 16 20s16-12 16-20C40 12 32 4 24 4z" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="22" r="6" stroke="currentColor" stroke-width="2.5"/></svg>
+                    </div>
+                    <h3 data-i18n="contact_address_title">Address</h3>
+                    <p class="contact-detail" data-i18n="contact_address">No. 2 Wutong Street, Sujiatun District, Shenyang City, China</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 28V16l8-6 8 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M17 28v-6h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>SYCU International</span>
+                    </div>
+                    <p data-i18n="footer_desc">Shenyang City University — School of International Education. Cultivating global talent since inception.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4 data-i18n="footer_quick">Quick Links</h4>
+                        <a href="#home" data-i18n="nav_home">Home</a>
+                        <a href="#about" data-i18n="nav_about">About</a>
+                        <a href="programs.html" data-i18n="nav_programs">Programs</a>
+                        <a href="campus-life.html" data-i18n="nav_campus">Campus</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-i18n="footer_admission">Admission</h4>
+                        <a href="admission.html" data-i18n="nav_apply">Apply Now</a>
+                        <a href="#admission" data-i18n="footer_process">Admission Process</a>
+                        <a href="#tuition" data-i18n="nav_programs">Tuition & Fees</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Shenyang City University. <span data-i18n="footer_rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
